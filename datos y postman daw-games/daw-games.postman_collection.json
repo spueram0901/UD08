@@ -1,0 +1,367 @@
+{
+	"info": {
+		"_postman_id": "e0b8e66e-b3d5-45dc-bf28-dfcd31a74d26",
+		"name": "daw-games",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "1"
+	},
+	"item": [
+		{
+			"name": "Obtener todos los juegos",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obtener un juego por ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Crear un juego",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nombre\": \"Nuevo Juego\",\n    \"genero\": \"RPG\",\n    \"plataformas\": \"PC\",\n    \"precio\": 49.99,\n    \"descargas\": 0,\n    \"tipo\": \"BASE\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/juegos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Modificar un juego",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"precio\": 39.99\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/juegos/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Borrar un juego",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Buscar juegos por género",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/genero?genero=RPG",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"genero"
+					],
+					"query": [
+						{
+							"key": "genero",
+							"value": "RPG"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Buscar juegos por nombre",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/nombre?nombre=Witcher",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"nombre"
+					],
+					"query": [
+						{
+							"key": "nombre",
+							"value": "Witcher"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Buscar juegos por plataforma",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/plataforma?plataforma=PC",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"plataforma"
+					],
+					"query": [
+						{
+							"key": "plataforma",
+							"value": "PC"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obtener expansiones",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/expansiones",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"expansiones"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obtener DLCs",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/dlc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"dlc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obtener juegos base",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/base",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"base"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Buscar juegos en rango de precios",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/precio?min=10&max=50",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"precio"
+					],
+					"query": [
+						{
+							"key": "min",
+							"value": "10"
+						},
+						{
+							"key": "max",
+							"value": "50"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Top 5 éxitos",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/exitos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"exitos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Marcar/desmarcar como completado",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/1/completar",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"1",
+						"completar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Aplicar descuento masivo",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/juegos/descuento?genero=RPG&porcentaje=0.20",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"juegos",
+						"descuento"
+					],
+					"query": [
+						{
+							"key": "genero",
+							"value": "RPG"
+						},
+						{
+							"key": "porcentaje",
+							"value": "0.20"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
